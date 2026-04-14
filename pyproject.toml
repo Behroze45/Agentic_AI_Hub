@@ -12,4 +12,5 @@ dependencies = [
     "openai-agents>=0.13.6",
     "pydantic>=2.12.5",
     "python-dotenv>=1.2.2",
+    
 ]
